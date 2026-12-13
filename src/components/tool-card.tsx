@@ -1,11 +1,28 @@
 "use client";
 
 import Link from "next/link";
-import type { Tool } from "@/lib/tools";
-import { ArrowUpRight } from "lucide-react";
+import {
+  ArrowUpRight,
+  BrainCircuit,
+  Calculator,
+  CalendarDays,
+  FileText,
+  Files,
+  Sparkles,
+} from "lucide-react";
+import type { Tool, ToolIconName } from "@/lib/tools";
+
+const iconMap = {
+  BrainCircuit,
+  Calculator,
+  CalendarDays,
+  FileText,
+  Files,
+  Sparkles,
+} satisfies Record<ToolIconName, typeof BrainCircuit>;
 
 export function ToolCard({ tool }: { tool: Tool }) {
-  const Icon = tool.icon;
+  const Icon = iconMap[tool.icon];
 
   return (
     <Link href={`/tools/${tool.slug}`} className="tool-card group">
