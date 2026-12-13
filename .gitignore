@@ -1,11 +1,11 @@
-node_modules/
+node_modules
+.next
+out
+dist
 .env
-.env.*
-!.env.example
-# Generated audio: large and reproducible from the cache key. Approved takes are
-# tracked by take registries (audio/takes/**.json) and can be committed if wanted.
-audio/cache/
-audio/mock-cache/
-audio/assembled/
-audio/auditions/
-output/
+.env.local
+.env.*.local
+.vercel
+.DS_Store
+*.log
+coverage
